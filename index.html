@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Horizon Trails | Travel Agency</title>
+  <meta name="description" content="Hand-planned tours, beach escapes and mountain getaways with Horizon Trails.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <a href="#home" class="logo">Horizon Trails</a>
+    <nav class="nav">
+      <a href="#destinations">Destinations</a>
+      <a href="#why-us">Why us</a>
+      <a href="#contact" class="btn btn-small">Plan my trip</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <div class="hero-text">
+        <h1>Pack light. Go far.</h1>
+        <p>Tours, beach breaks and mountain escapes planned by people who have actually been there.</p>
+        <a href="#destinations" class="btn">See destinations</a>
+      </div>
+    </section>
+
+    <!-- Destinations -->
+    <section class="section" id="destinations">
+      <h2>Where to next?</h2>
+      <p class="lead">Four favourites our travellers keep coming back to.</p>
+
+      <div class="grid">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80" alt="Turquoise beach with white sand">
+          <div class="card-body">
+            <h3>Island beaches</h3>
+            <p>7 days of sun, snorkelling and slow evenings.</p>
+            <span class="price">from $620</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=800&q=80" alt="Mountain lake at sunrise">
+          <div class="card-body">
+            <h3>Mountain lakes</h3>
+            <p>5 days of crisp air, easy hikes and cosy lodges.</p>
+            <span class="price">from $480</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=800&q=80" alt="Temple gate surrounded by greenery">
+          <div class="card-body">
+            <h3>Temple trails</h3>
+            <p>6 days of culture, street food and local guides.</p>
+            <span class="price">from $540</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=800&q=80" alt="City street with the Eiffel Tower in the distance">
+          <div class="card-body">
+            <h3>City breaks</h3>
+            <p>4 days of museums, cafés and late-night walks.</p>
+            <span class="price">from $710</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Why us -->
+    <section class="section section-tint" id="why-us">
+      <h2>Travel without the stress</h2>
+      <div class="features">
+        <div class="feature">
+          <h3>One clear price</h3>
+          <p>Flights, stays and transfers are quoted together. No surprise fees at checkout.</p>
+        </div>
+        <div class="feature">
+          <h3>Local guides</h3>
+          <p>Small groups led by people who live where you are going.</p>
+        </div>
+        <div class="feature">
+          <h3>Help when you need it</h3>
+          <p>Message us any time during your trip and a real person replies.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Banner image -->
+    <section class="banner" aria-label="Scenic road through mountains"></section>
+
+    <!-- Contact -->
+    <section class="section" id="contact">
+      <h2>Tell us where you want to go</h2>
+      <p class="lead">Send your dates and ideas. We reply within one working day.</p>
+
+      <form class="form" action="#" method="post">
+        <label>Name
+          <input type="text" name="name" required>
+        </label>
+        <label>Email
+          <input type="email" name="email" required>
+        </label>
+        <label>Destination
+          <select name="destination">
+            <option>Island beaches</option>
+            <option>Mountain lakes</option>
+            <option>Temple trails</option>
+            <option>City breaks</option>
+          </select>
+        </label>
+        <label>Your plans
+          <textarea name="message" rows="4"></textarea>
+        </label>
+        <button type="submit" class="btn">Send my request</button>
+      </form>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Horizon Trails. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
